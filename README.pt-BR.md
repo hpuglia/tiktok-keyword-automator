@@ -6,7 +6,7 @@
 
 Automação de palavras-chave em massa para TikTok Web, com interface inspirada no vidro do iOS.
 
-![Version](https://img.shields.io/badge/version-1.0.0-0A84FF?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.1-0A84FF?style=flat-square)
 [![MIT License](https://img.shields.io/badge/license-MIT-34C759?style=flat-square)](LICENSE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tampermonkey](https://img.shields.io/badge/Tampermonkey-userscript-333333?style=flat-square&logo=tampermonkey)
@@ -122,3 +122,7 @@ Relate problemas e sugira melhorias nas [Issues do GitHub](https://github.com/hp
 ## Licença
 
 [MIT](LICENSE). Projeto independente, não oficial, sem vínculo ou endosso do TikTok, Apple ou Tampermonkey.
+
+## Privacy Shield opcional (v1.1.0, experimental)
+
+Um complemento de proteção de rede, sem interface adicional, está disponível em [privacy-shield/](privacy-shield/README.md). Inclui uma extensão Chromium Manifest V3 com regras restritas ao TikTok e uma [lista de filtros](https://raw.githubusercontent.com/hpuglia/tiktok-keyword-automator/main/privacy-shield/filters.txt) para bloqueadores compatíveis. Para cobertura mais ampla de rastreadores e publicidade, prefira as listas mantidas EasyList/EasyPrivacy no uBlock Origin ou uBlock Origin Lite. O userscript continua na versão 1.0.1, sem ampliação automática de permissões nem instalação do complemento. Consulte a documentação para instalar e testar.
