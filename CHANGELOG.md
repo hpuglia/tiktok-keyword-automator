@@ -1,5 +1,12 @@
 # Changelog
 
+## Privacy Shield 1.1.1 — 2026-11-29
+
+- Add a static Clean Feed stylesheet hiding likes, comments, favorites and their counters.
+- Preserve sharing and playback controls.
+- No changes to the network rules or userscript. Live-browser validation pending.
+
+
 ## Privacy Shield 1.1.0 — 2026-11-29
 
 - Optional separate Chromium MV3 companion and custom filter subscription, scoped to TikTok-initiated requests.
