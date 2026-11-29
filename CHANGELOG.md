@@ -1,5 +1,16 @@
 # Changelog
 
+## Privacy Shield 1.1.0 — 2026-11-29
+
+- Optional separate Chromium MV3 companion and custom filter subscription, scoped to TikTok-initiated requests.
+- Five conservative analytics/event and third-party ad endpoint rules; no authentication or anti-abuse modifications.
+- Experimental; no live browser validation. Userscript version remains 1.0.1.
+
+## Userscript 1.0.1 — 2026-11-29
+
+- Accept trailing slashes in the two supported keyword-filtering routes.
+
+
 ## 1.0.0 — 2026-11-29
 
 - First public version of TikTok Filter Glass.
