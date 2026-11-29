@@ -6,7 +6,7 @@
 
 Bulk keyword filtering for TikTok Web, with an iOS-inspired glass interface.
 
-![Version](https://img.shields.io/badge/version-1.0.0-0A84FF?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.1-0A84FF?style=flat-square)
 [![MIT License](https://img.shields.io/badge/license-MIT-34C759?style=flat-square)](LICENSE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tampermonkey](https://img.shields.io/badge/Tampermonkey-userscript-333333?style=flat-square&logo=tampermonkey)
@@ -122,3 +122,7 @@ Bug reports and improvements are welcome via [GitHub Issues](https://github.com/
 ## License
 
 [MIT](LICENSE). Independent, unofficial project; not affiliated with or endorsed by TikTok, Apple or Tampermonkey.
+
+## Optional Privacy Shield (v1.1.0, experimental)
+
+A separate, non-visual network protection companion is available in [privacy-shield/](privacy-shield/README.md). It provides a small TikTok-scoped Chromium Manifest V3 extension and a [custom filter subscription](https://raw.githubusercontent.com/hpuglia/tiktok-keyword-automator/main/privacy-shield/filters.txt) for compatible blockers. For broader tracking and advertising protection, prefer maintained EasyList/EasyPrivacy rules in uBlock Origin or uBlock Origin Lite. The Tampermonkey script is still v1.0.1; no broader permissions or automatic installation of the companion are introduced. See the companion documentation for installation, limitations and testing.
