@@ -123,6 +123,8 @@ Relate problemas e sugira melhorias nas [Issues do GitHub](https://github.com/hp
 
 [MIT](LICENSE). Projeto independente, não oficial, sem vínculo ou endosso do TikTok, Apple ou Tampermonkey.
 
-## Privacy Shield opcional (v1.1.0, experimental)
+## Privacy Shield opcional (v1.1.1, experimental)
 
-Um complemento de proteção de rede, sem interface adicional, está disponível em [privacy-shield/](privacy-shield/README.md). Inclui uma extensão Chromium Manifest V3 com regras restritas ao TikTok e uma [lista de filtros](https://raw.githubusercontent.com/hpuglia/tiktok-keyword-automator/main/privacy-shield/filters.txt) para bloqueadores compatíveis. Para cobertura mais ampla de rastreadores e publicidade, prefira as listas mantidas EasyList/EasyPrivacy no uBlock Origin ou uBlock Origin Lite. O userscript continua na versão 1.0.1, sem ampliação automática de permissões nem instalação do complemento. Consulte a documentação para instalar e testar.
+Um complemento de proteção de rede e redução de distrações, está disponível em [privacy-shield/](privacy-shield/README.md). Inclui uma extensão Chromium Manifest V3 com regras restritas ao TikTok e uma [lista de filtros](https://raw.githubusercontent.com/hpuglia/tiktok-keyword-automator/main/privacy-shield/filters.txt) para bloqueadores compatíveis. Para cobertura mais ampla de rastreadores e publicidade, prefira as listas mantidas EasyList/EasyPrivacy no uBlock Origin ou uBlock Origin Lite. O userscript continua na versão 1.0.1, sem ampliação automática de permissões nem instalação do complemento. Consulte a documentação para instalar e testar.
+
+A versão 1.1.1 também oculta curtidas, comentários, favoritos e seus contadores por CSS estático, mantendo o compartilhamento. O userscript e as regras de rede permanecem inalterados.
