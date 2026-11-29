@@ -1,6 +1,6 @@
-# Privacy Shield (experimental) — v1.1.0
+# Privacy Shield (experimental) — v1.1.1
 
-Optional, non-visual companion to TikTok Filter Glass. The existing Tampermonkey script remains unchanged. Choose **one** of the following approaches; no need to install both.
+Optional privacy and distraction-reduction companion to TikTok Filter Glass. The existing Tampermonkey script remains unchanged. For network protection, choose a maintained blocker or the standalone extension. The standalone extension also provides cosmetic cleanup.
 
 ## Recommended: maintained content blocker
 
@@ -15,7 +15,11 @@ If your blocker supports custom subscriptions, add [filters.txt](https://raw.git
 3. Enable Developer mode, choose Load unpacked, and select the privacy-shield folder.
 4. Reload TikTok. Disable the extension if any feature stops working.
 
-No popup, content script, background process, remote code or telemetry. Uses Manifest V3 declarativeNetRequest with five static network rules limited to TikTok-initiated requests. Unpacked extensions need manual updates.
+No popup, JavaScript content script, background process, remote code or telemetry. A static stylesheet (clean-feed.css) hides like, comment and favorite buttons and counters on www.tiktok.com; sharing remains available. Uses Manifest V3 declarativeNetRequest with five static network rules limited to TikTok-initiated requests. Unpacked extensions need manual updates.
+
+## Clean Feed
+
+The stylesheet targets the observed data-e2e and data-key-interaction attributes. It does not delete interactions or change account settings. No additional JavaScript is injected. Disable the extension to restore these controls. The CSS has not yet been tested in a live browser.
 
 ## Scope and rationale
 
