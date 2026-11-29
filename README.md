@@ -123,6 +123,8 @@ Bug reports and improvements are welcome via [GitHub Issues](https://github.com/
 
 [MIT](LICENSE). Independent, unofficial project; not affiliated with or endorsed by TikTok, Apple or Tampermonkey.
 
-## Optional Privacy Shield (v1.1.0, experimental)
+## Optional Privacy Shield (v1.1.1, experimental)
 
-A separate, non-visual network protection companion is available in [privacy-shield/](privacy-shield/README.md). It provides a small TikTok-scoped Chromium Manifest V3 extension and a [custom filter subscription](https://raw.githubusercontent.com/hpuglia/tiktok-keyword-automator/main/privacy-shield/filters.txt) for compatible blockers. For broader tracking and advertising protection, prefer maintained EasyList/EasyPrivacy rules in uBlock Origin or uBlock Origin Lite. The Tampermonkey script is still v1.0.1; no broader permissions or automatic installation of the companion are introduced. See the companion documentation for installation, limitations and testing.
+A separate network protection and distraction-reduction companion is available in [privacy-shield/](privacy-shield/README.md). It provides a small TikTok-scoped Chromium Manifest V3 extension and a [custom filter subscription](https://raw.githubusercontent.com/hpuglia/tiktok-keyword-automator/main/privacy-shield/filters.txt) for compatible blockers. For broader tracking and advertising protection, prefer maintained EasyList/EasyPrivacy rules in uBlock Origin or uBlock Origin Lite. The Tampermonkey script is still v1.0.1; no broader permissions or automatic installation of the companion are introduced. See the companion documentation for installation, limitations and testing.
+
+Privacy Shield 1.1.1 also hides like, comment and favorite controls and counters using a static stylesheet, while retaining sharing. No changes to the userscript or network rules.
