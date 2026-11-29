@@ -1,0 +1,11 @@
+[Adblock Plus 2.0]
+! Title: TikTok Filter Glass — Privacy Shield
+! Version: 1.1.0
+! Homepage: https://github.com/hpuglia/tiktok-keyword-automator
+! Expires: 7 days
+! Scope: TikTok-initiated requests only; conservative supplementary rules.
+||analytics.tiktok.com^$domain=tiktok.com
+||mcs-va.tiktokv.com/v1/list^$domain=tiktok.com
+||mcs16-normal-useastred.tiktokw.eu/v1/list^$domain=tiktok.com
+||securepubads.g.doubleclick.net^$domain=tiktok.com
+||pagead2.googlesyndication.com^$domain=tiktok.com
