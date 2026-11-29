@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "TikTok Filter Glass — Privacy Shield",
-  "version": "1.1.0",
-  "description": "Optional network-level privacy rules for TikTok Web.",
+  "version": "1.1.1",
+  "description": "Optional network privacy and distraction reduction for TikTok Web.",
   "permissions": [
     "declarativeNetRequest"
   ],
@@ -15,5 +15,16 @@
       }
     ]
   },
-  "homepage_url": "https://github.com/hpuglia/tiktok-keyword-automator"
+  "homepage_url": "https://github.com/hpuglia/tiktok-keyword-automator",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tiktok.com/*"
+      ],
+      "css": [
+        "clean-feed.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
 }
