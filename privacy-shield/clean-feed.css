@@ -1,0 +1,15 @@
+/* TikTok Web: hide engagement controls and their counters.
+ * Sharing, playback, navigation and account controls are intentionally untouched.
+ * Selectors use the data-e2e and data-key-interaction attributes observed in the UI.
+ */
+[role="button"]:is(
+  [data-e2e="like-icon"],
+  [data-e2e="comment-icon"],
+  [data-e2e="favorite-icon"],
+  [data-key-interaction="action_like"],
+  [data-key-interaction="action_comment"],
+  [data-key-interaction="action_favorite"]
+),
+[aria-haspopup="dialog"]:has(> [role="button"][data-e2e="favorite-icon"]) {
+  display: none !important;
+}
