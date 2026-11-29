@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.0.0 — 2026-11-29
+
+- First public version of TikTok Filter Glass.
+- Glass-style movable and collapsible panel with persistent position.
+- Bulk keyword queue with whitespace, comma and semicolon separators.
+- Automatic feed selection, explicit rejection handling and duplicate detection.
+- Local queue persistence, rejection history and progress counters.
+- Adjustable delay, stop button and pause after repeated rejections or unexpected errors.
+- Support for both keyword-filtering routes.
+- GitHub update and download metadata.
+- Brazilian Portuguese interface; experimental English TikTok control recognition.
+
+The public build has not yet been fully tested in a live browser.
